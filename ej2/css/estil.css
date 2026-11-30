@@ -1,0 +1,65 @@
+/* fondo oscuro titulo a la izquierda y menu a la derecha */
+header {
+    background-color: #2c3e50; 
+    color: white; 
+    display: flex; 
+    justify-content: space-between; 
+    
+}
+/* menu en horizontal y sin puntos */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+ /* el enlace del menu en blanco y sin subrayado*/ 
+nav a {  
+    color: white; 
+    text-decoration: none;
+ }
+
+/* al pasar el raton el enlace se pone verde */
+nav a:hover {
+  color: #27ae60;
+}
+ 
+/* el cuerpo en fila y si no cabe baja a la linea de abajo */
+body {
+  display: flex;
+  flex-wrap: wrap;
+}
+/* cabecera y pie ocupan todo el ancho */
+header, footer {
+  width: 100%;
+}
+/*los articulos ocupan el 70% a la izquierda*/
+main {
+  width: 70%;
+}
+/*"los consejos ocupan el 28% a la derecha*/
+aside {
+  width: 28%;
+  background-color: #ecf0f1;
+}
+
+/*articulos con fondo blanco, borde verde a la izquierda y sombra_ */
+article {
+  background-color: white;
+  border-left: 4px solid #27ae60;
+  box-shadow: 0 2px 5px gray;
+}
+/* titulo de los consejos en verde oscuro */
+aside h2 {
+  color: darkgreen;
+}
+/* puntos de la lista en verde */
+aside li::marker {
+  color: #27ae60;
+}
+
+/* pie centrado, con fondo oscuro y texto gris claro */
+footer {
+  text-align: center;
+  background-color: #2c3e50;
+  color: lightgray;
+}
